@@ -97,18 +97,20 @@ A full-stack MERN application designed to manage job applications throughout the
 
 **Tech:** React · Node.js · Express.js · MongoDB · JWT · Multer
 
-### 😴 Wearable Data to Sleep Quality Prediction
+### 📈 FolioX — Stock Market Tracking Platform
 
-[![Repository](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Adeshprasad/WearableDataToSleepQualityPrediction)
+[![LIVE DEMO](https://img.shields.io/badge/▲_LIVE_DEMO-VISIT_APP-00C7B7?style=for-the-badge)](https://foliox-stock-tracker.vercel.app)
+[![SOURCE CODE](https://img.shields.io/badge/◉_SOURCE_CODE-GITHUB-24292F?style=for-the-badge&logo=github)](https://github.com/Adeshprasad/foliox-stock-tracker)
 
-An end-to-end time-series machine learning pipeline that predicts sleep quality using wearable-device data.
+A full-stack stock market tracking platform built to explore market trends, analyze stocks, manage watchlists, and monitor price movements.
 
-- Worked with features such as step count, heart rate, and screen time.
-- Engineered lag features and rolling averages.
-- Used chronological train/test splitting to prevent data leakage.
-- Compared Linear Regression and Random Forest using MAE and R².
+- Built a market dashboard featuring stock heatmaps, market news, and an interactive stock screener.
+- Integrated Finnhub API for stock search, market news, and financial data.
+- Implemented user authentication and MongoDB-backed personalized watchlists.
+- Developed configurable upper and lower price alerts with scheduled monitoring using Inngest.
+- Integrated Google Gemini for AI-generated market news summaries and automated email workflows.
 
-**Tech:** Python · pandas · NumPy · scikit-learn
+**Tech:** Next.js · React · TypeScript · Tailwind CSS · MongoDB · Better Auth · Finnhub · TradingView · Inngest · Gemini · Nodemailer
 
 ### 🌉 KaushalSetu — Full-Stack Web Application
 
@@ -130,6 +132,19 @@ A full-stack web application connecting rural youth in India with vocational job
 
 **Tech:** React · TypeScript · Vite · Tailwind CSS · Node.js · Express · Firebase · Gemini API
 
+### 😴 Wearable Data to Sleep Quality Prediction
+
+[![Repository](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Adeshprasad/WearableDataToSleepQualityPrediction)
+
+An end-to-end time-series machine learning pipeline that predicts sleep quality using wearable-device data.
+
+- Worked with features such as step count, heart rate, and screen time.
+- Engineered lag features and rolling averages.
+- Used chronological train/test splitting to prevent data leakage.
+- Compared Linear Regression and Random Forest using MAE and R².
+
+**Tech:** Python · pandas · NumPy · scikit-learn
+
 ---
 
 ## 💼 Experience
@@ -145,7 +160,7 @@ A full-stack web application connecting rural youth in India with vocational job
 
 ## 🏆 Achievements
 
-- 🏅 **Top 50, UnvibeCode Engineering Challenge 2026 (Cohort 2)** by Alphashots.ai: ranked 42nd of 100 participants
+- 🏅 **Top 50, UnvibeCode Engineering Challenge 2026 (Cohort 2)** by Alphashots.ai: ranked 42nd among participants.
 - 🥉 **3rd Place — Hack Quest**, COGNEBULA '26, National Level Technical Symposium, Velammal Engineering College.
 - 🥉 **3rd Place — Street Coding**, TANTRAZ '26.
 - 🎓 **CGPA: 9.51 / 10** — B.Tech Computer Science and Engineering.
